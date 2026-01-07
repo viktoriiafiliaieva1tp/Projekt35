@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Poprawna struktura HTML5</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        .blok1 {
+            background-color: lightblue;
+            color: #333;
+            border: 3px solid navy;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 8px;
+        }
+        .blok2 {
+            background-color: #3498db;
+            color: white;
+            border: 2px dashed orange;
+            margin: 12px;
+            border-radius: 8px;
+        }
+        .blok3 {
+            background-color: rgba(46, 204, 113, 0.7);
+            color: #2c3e50;
+            border: 4px solid #e74c3c;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+
+        .blok1 h2, .blok2 h2, .blok3 h2 {
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+
+        .blok1 p, .blok2 p, .blok3 p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blok1">
+        <h2>Pierwszy Blok (Kolor Nazwą)</h2>
+        <p>To jest pierwszy blok, stylizowany za pomocą nazwy koloru.</p>
+    </div>
+
+    <div class="blok2">
+        <h2>Drugi Blok (Kolor HEX)</h2>
+        <p>Ten blok używa koloru HEX (#3498db) dla tła i białego tekstu, tworząc mocny kontrast.</p>
+    </div>
+
+    <div class="blok3">
+        <h2>Trzeci Blok (Kolor RGBA)</h2>
+        <p>Trzeci blok posiada tło w formacie RGBA (z lekką przezroczystością) oraz ciemny tekst dla dobrej czytelności.</p>
+    </div>
+
+</body>
+</html>
